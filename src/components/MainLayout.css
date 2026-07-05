@@ -14,7 +14,7 @@
 
   z-index: 0;
 
-  ::before {
+  &::before {
     z-index: 10;
 
     content: "";
@@ -26,7 +26,7 @@
     background-color: #52ffe5;
   }
 
-  ::after {
+  &::after {
     z-index: 10;
 
     content: "";

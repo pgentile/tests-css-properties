@@ -8,8 +8,8 @@ export default function Home() {
 
   return (
     <div>
-      <h3>Welcome Home!</h3>
-      {range(0, 10).map((i) => (
+      <h1>Welcome Home!</h1>
+      {Array.from(range(0, 10)).map((i) => (
         <p key={i}>{loremIpsum}</p>
       ))}
     </div>

@@ -4,11 +4,12 @@ import MainLayout from "../components/MainLayout";
 export default function RootLayout() {
   return (
     <MainLayout>
-      <div>
+      <nav>
         <Link to="/">Home</Link>
-      </div>
-      <hr />
-      <Outlet />
+      </nav>
+      <main>
+        <Outlet />
+      </main>
     </MainLayout>
   );
 }

@@ -11,7 +11,7 @@ export default function MainLayout({
       <div className="inner">
         <div className="content">{children}</div>
         <div className="test-input">
-          <input type="text" placeholder="Type something..." />
+          <input name="test-input" type="text" placeholder="Type something..." />
         </div>
       </div>
     </div>
